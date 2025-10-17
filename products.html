@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop - Houseplant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="index.html">Houseplant</a></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="controls">
+      <h2>Our Plants</h2>
+      <div class="category-filters">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="indoor">Indoor</button>
+        <button class="category-btn" data-category="succulent">Succulents</button>
+        <button class="category-btn" data-category="hanging">Hanging</button>
+      </div>
+    </section>
+    <section id="products" class="products-grid"></section>
+  </main>
+  <footer class="footer">
+    <small>© <span id="year"></span> Houseplant Store</small>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://unpkg.com/redux@4.2.1/dist/redux.min.js"></script>
+  <script src="store.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
